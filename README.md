@@ -1,26 +1,31 @@
 # 你好，我是小墨 👋
 
-我把 AI Agent 的学习过程整理成中文路线，也把内容创作和开发中反复使用的工具开源。比起罗列功能，我更关心一件事能否跑通、复现，并由你自己验收。
+我把 AI Agent 的学习过程整理成中文路线，也把自己每天在用的 Agent 和创作工具开源。比起罗列功能，我更关心一件事能否跑通、复现，并由你自己验收。
 
-**第一次来？** [从零学习 Pi](https://pi.xiaomovps.com/guide/start-here) · [浏览开源项目](https://github.com/xiaomoBoy?tab=repositories) · [了解我与合作方式](https://xiaomovps.com)
+**第一次来？** [从零学习 Pi](https://pi.xiaomovps.com/guide/start-here) · [搭一个自己的 Agent](https://github.com/xiaomoBoy/pi-durable-assistant) · [了解我与合作方式](https://xiaomovps.com)
 
-## 学习与内容
-
-- **[Pi Coding Agent 中文学习蓝皮书](https://github.com/xiaomoBoy/pi-bluebook)**：面向中文初学者的非官方实战路线。从安装和第一个真实任务开始，逐步走到会话、上下文、扩展与长期工作流。[在线阅读 →](https://pi.xiaomovps.com)
-- **[AI Spark 知识库](https://github.com/aisparkedu/knowledge-base)**：我参与建设的团队知识库，汇集 AI 入门、工具、编程智能体与内容创作资料。
-- **[小墨同学 · Pi 实操笔记](https://xiaomovps.com)**：我的实践笔记、代表内容和合作入口。
-
-## 开源工具
+## Pi 系列：从学会用 Agent，到拥有自己的 Agent
 
 | 项目 | 能帮你做什么 |
 | --- | --- |
-| [claude-writing-skills](https://github.com/xiaomoBoy/claude-writing-skills) | 用一组 Claude Code Skills 串起资料收集、文章优化与多平台发布。 |
-| [github-publisher](https://github.com/xiaomoBoy/github-publisher) | 帮初次开源的人检查本地项目，再安全地发布到 GitHub。 |
-| [visual-deck](https://github.com/xiaomoBoy/visual-deck) | 把选题或大纲做成图文混合的 HTML 演示稿，并可导出视频。 |
-| [claude-pet](https://github.com/xiaomoBoy/claude-pet) | 在 macOS 桌面显示 Claude Code 的工作状态，等待操作或任务完成时提醒你。 |
+| [Pi 学习蓝皮书](https://github.com/xiaomoBoy/pi-bluebook) | 面向中文初学者的非官方 Pi Coding Agent 实战路线。从安装和第一个可验收任务开始，逐步走到会话、上下文、扩展与长期工作流。[在线阅读 →](https://pi.xiaomovps.com) |
+| [Pi Durable Assistant](https://github.com/xiaomoBoy/pi-durable-assistant) | 可自托管的个人 Agent：进程重启后接着跑任务，带网页界面、子 Agent、定时计划、长期记忆和可选的微信通道。不填 API Key 也能在本地体验。 |
+| [Pi Durable Edge](https://github.com/xiaomoBoy/pi-durable-edge) | 上面这个 Agent 的 Cloudflare 版，跑在 Workers 和 Durable Objects 上，提供一键部署按钮，不用买服务器。目前是实验版。 |
 
-刚开始学 GitHub？可以从 [github-first-project](https://github.com/xiaomoBoy/github-first-project) 练习仓库、提交、分支和发布。
+## Claude Code 工具
+
+| 项目 | 能帮你做什么 |
+| --- | --- |
+| [claude-writing-skills](https://github.com/xiaomoBoy/claude-writing-skills) | 写长文用的 5 个 Claude Code Skills：收集素材、给文章打分改写，再同步到知乎、掘金、公众号等平台的草稿箱。 |
+| [visual-deck](https://github.com/xiaomoBoy/visual-deck) | 把选题或大纲做成图文混合的全屏 HTML 演示稿，并可导出 MP4。 |
+| [claude-pet](https://github.com/xiaomoBoy/claude-pet) | macOS 桌面小螃蟹：实时显示 Claude Code 在干活、等你授权还是已经完成，需要你时提醒你。 |
+| [github-publisher](https://github.com/xiaomoBoy/github-publisher) | 帮第一次开源的人发布本地项目。推送前先扫描密钥和隐私路径，发现风险就停下。 |
+
+## 更多
+
+- **[AI Spark 知识库](https://github.com/aisparkedu/knowledge-base)**：我参与建设的团队知识库，汇集 AI 入门、工具、编程智能体与内容创作资料。
+- **[小墨同学 · Pi 实操笔记](https://xiaomovps.com)**：我的实践笔记、代表内容和合作入口。
 
 **联系与交流：** [个人网站](https://xiaomovps.com) · [X @xiaomovps](https://x.com/xiaomovps)
 
-<sub>I write practical Chinese guides for AI Agents and open-source tools from my own workflows.</sub>
+<sub>I write practical Chinese guides for AI Agents and open-source the tools I use every day: a Pi learning handbook, a self-hosted durable agent, and Claude Code skills.</sub>
