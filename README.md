@@ -25,8 +25,9 @@
 
 - **[传家宝 VPS 监控](https://www.legacyvps.com/scanidc/)**：面向自托管与 24 小时云端部署的海外 VPS 实时库存与优惠码监控，配套 [VPS 实测博客](https://www.legacyvps.com/)。
 - **[AI Spark 知识库](https://github.com/aisparkedu/knowledge-base)**：我参与建设的团队知识库，汇集 AI 入门、工具、编程智能体与内容创作资料。
+- **[小墨 AI 邮件周报（Substack）](https://xiaomovps.substack.com)**：每周最多 1 封，分享亲测跑通的 AI Agent 实操、省 Token 配置与开源排雷（全免费，订阅即领精华合集）。
 - **[小墨同学 · Pi 实操笔记](https://xiaomovps.com)**：我的实践笔记、代表内容和合作入口。
 
-**联系与交流：** [个人网站](https://xiaomovps.com) · [X @xiaomovps](https://x.com/xiaomovps)
+**联系与交流：** [个人网站](https://xiaomovps.com) · [邮件周报](https://xiaomovps.substack.com) · [X @xiaomovps](https://x.com/xiaomovps)
 
 <sub>I write practical Chinese guides for AI Agents and open-source the tools I use every day: a Pi learning handbook, a self-hosted durable agent, and Claude Code skills.</sub>
